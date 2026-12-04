@@ -1,5 +1,5 @@
 ---
-title: "Length-OOD Generalization and Transfer Learning Limits on Dynamic Programming Problems"
+title: "Length Generalization Limits and the Representational Geometry of Dynamic Programming Problems"
 date: 2026-09-01
 venue: "NeurReps Workshop @ NeurIPS 2026"
 advisors:
@@ -11,8 +11,7 @@ collaborators: []
 # image_alt: "Tropical hypersurface of a shortest-path polynomial"
 # TODO: add links as they become available
 links:
-#   paper:
-   arxiv: https://arxiv.org/abs/2608.25034
+    paper: https://arxiv.org/abs/2608.25034
 #   code:
 #   poster:
 #   slides:
@@ -26,4 +25,4 @@ We demonstrate that embedding DPs as a tropical polynomial is lossy and does not
 (setting a variable to each identity) are neither injective nor always closed within the DP.
 Series and parallel composition fail to construct all DAG topologies from
 smaller sub-DAGs, and even all terminal-only operations do not capture all DP
-compositions.
+compositions. Together, our results hint at the need for compositional structure beyond tropical algebra.
