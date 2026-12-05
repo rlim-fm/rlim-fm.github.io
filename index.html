@@ -21,7 +21,7 @@ redirect_from:
       <a href="https://www.budapestsemesters.com/">Budapest Semesters in Mathematics</a> and finished with honors.
       I study the geometry of generalization and representation in machine learning, with specific interests in
       length extrapolation for neural algorithmic reasoning and gradient-based interpolation for implicit neural
-      representations. I use tools from tropical, polyhedral, and convex geometry.
+      representations. I use tools from combinatorics, functional analysis, and tropical and polyhedral geometry
     </p>
 
     <nav class="links" aria-label="Profiles and contact">
@@ -33,20 +33,6 @@ redirect_from:
     </nav>
   </div>
 </header>
-
-{% if site.data.news and site.data.news.size > 0 %}
-<section class="section" id="news">
-  <h2>News</h2>
-  <ul class="news">
-    {% for item in site.data.news %}
-    <li class="news__item">
-      <span class="news__date">{{ item.date | date: "%b %Y" }}</span>
-      <span class="news__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span>
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-{% endif %}
 
 {% assign projects = site.projects | sort: "date" | reverse %}
 {% if projects.size > 0 %}
@@ -84,7 +70,7 @@ redirect_from:
       {% if project.collaborators and project.collaborators.size > 0 %}
       <p class="proj__people">
         <span class="proj__role">{% if project.collaborators.size == 1 %}Collaborator{% else %}Collaborators{% endif %}:</span>
-        {% for person in project.collaborators %}{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+        {% for person in project.collaborators %}{% assign pname = person.name | default: person %}{% if person.url %}<a href="{{ person.url }}">{{ pname }}</a>{% else %}{{ pname }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
       </p>
       {% endif %}
 
@@ -104,5 +90,19 @@ redirect_from:
     </div>
   </article>
   {% endfor %}
+</section>
+{% endif %}
+
+{% if site.data.news and site.data.news.size > 0 %}
+<section class="section" id="news">
+  <h2>News</h2>
+  <ul class="news">
+    {% for item in site.data.news %}
+    <li class="news__item">
+      <span class="news__date">{{ item.date | date: "%b %Y" }}</span>
+      <span class="news__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span>
+    </li>
+    {% endfor %}
+  </ul>
 </section>
 {% endif %}

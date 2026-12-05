@@ -13,7 +13,7 @@ collaborators: []
 links:
     paper: https://arxiv.org/abs/2608.25034
 #   code:
-#   poster:
+    poster: /files/triality-neurreps-poster.pdf
 #   slides:
 #   bibtex:
 ---
