@@ -5,7 +5,7 @@ venue: "Under Review"
 advisors:
   - name: "Jeová Farias, Ph.D."
     url: "https://jeovafarias.github.io/"
-collaborators: [András Benczúr, Ph.D., Bálint Zoltán Daróczy, Ph.D.]
+collaborators: ["András Benczúr, Ph.D.", "Bálint Zoltán Daróczy, Ph.D."]
 # TODO: add a representative image
 # image: /images/pubs/clustered-minibatching.png
 # image_alt: ""
