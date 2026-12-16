@@ -1,5 +1,8 @@
 # Newest first. `text` is rendered as Markdown, so links and emphasis work.
-- date: 2026-09-01
+- date: 2026-12-14
+  text: >-
+    I was recognized as a Finalist for the Computing Research Association's Outstanding Undergraduate Researcher Award!
+- date: 2026-12-04
   text: >-
     I am attending [NeurReps](https://neurreps.org/) and NeurIPS 2026, presenting my joint work with Ruriko Yoshida, 
     ["On the Representational Geometry of Dynamic Programs"](https://arxiv.org/abs/2608.25034).

@@ -1,7 +1,7 @@
 ---
 title: "ALPS: Annealed Local Penalties for Efficient Sobolev Regularization on Implicit Neural Representations"
 date: 2026-12-01
-venue: "Under Review"
+venue: "Preprint"
 advisors:
   - name: "Jeová Farias, Ph.D."
     url: "https://jeovafarias.github.io/"
