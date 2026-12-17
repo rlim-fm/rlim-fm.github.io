@@ -1,7 +1,7 @@
 # Newest first. `text` is rendered as Markdown, so links and emphasis work.
 - date: 2026-12-14
   text: >-
-    I was recognized as a Finalist for the Computing Research Association's Outstanding Undergraduate Researcher Award!
+    I was recognized as a Finalist for the [CRA's Outstanding Undergraduate Researcher Award](https://cra.org/about/awards/outstanding-undergraduate-researcher-award/)!
 - date: 2026-12-04
   text: >-
     I am attending [NeurReps](https://neurreps.org/) and NeurIPS 2026, presenting my joint work with Ruriko Yoshida, 
